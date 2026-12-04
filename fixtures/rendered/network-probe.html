@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head><meta charset="utf-8"><title>اختبار عزل الشبكة</title>
+<!-- Test-only fixture: every request targets the local test listener on 127.0.0.1:47923. -->
+<link rel="stylesheet" href="http://127.0.0.1:47923/css">
+<link rel="preconnect" href="http://127.0.0.1:47923">
+<script src="http://127.0.0.1:47923/script"></script>
+</head>
+<body>
+<h1>صفحة تجريبية لاختبار عزل الشبكة</h1>
+<p>تحاول هذه الصفحة إرسال طلبات شبكة متعددة يجب أن تُحجب جميعها.</p>
+<img src="http://127.0.0.1:47923/img" alt="">
+<iframe src="http://127.0.0.1:47923/redirect-frame"></iframe>
+<script>
+fetch('http://127.0.0.1:47923/fetch').catch(function () {});
+var x = new XMLHttpRequest(); x.open('GET', 'http://127.0.0.1:47923/xhr'); x.send();
+try { new WebSocket('ws://127.0.0.1:47923/ws'); } catch (e) {}
+try { navigator.sendBeacon('http://127.0.0.1:47923/beacon', 'x'); } catch (e) {}
+setTimeout(function () { location.href = 'http://127.0.0.1:47923/navigate'; }, 200);
+</script>
+</body>
+</html>

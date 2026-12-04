@@ -1,0 +1,27 @@
+[package]
+name = "wakkal"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Arabic-first linter for HTML language, direction and Unicode bidi metadata"
+license = "MIT"
+repository = "https://github.com/SaudiSavvy/wakkal"
+readme = "README.md"
+exclude = ["/spikes"]
+publish = false
+
+[dependencies]
+chromiumoxide = { version = "0.9.1", default-features = false, optional = true }
+clap = { version = "4.6.10", features = ["derive"] }
+futures-util = { version = "0.3", default-features = false, features = ["std"], optional = true }
+libc = { version = "0.2", optional = true }
+scraper = { version = "0.29.0", default-features = false }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+thiserror = "2.0.21"
+tokio = { version = "1", default-features = false, features = ["rt", "time", "process", "io-util", "macros"], optional = true }
+
+[features]
+default = []
+# Experimental rendered inspection of bundled fixtures via local Chrome (CDP).
+rendered = ["dep:chromiumoxide", "dep:tokio", "dep:futures-util", "dep:libc"]
