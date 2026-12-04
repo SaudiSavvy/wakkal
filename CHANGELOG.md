@@ -3,9 +3,9 @@
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and the
 project intends to follow semantic versioning once released.
 
-## [0.1.0] — unreleased
+## [0.1.0] — 2026-12-04
 
-First public release candidate of Wakkal Linter. Not yet published.
+First public release of Wakkal Linter (source only).
 
 ### Added
 
