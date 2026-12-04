@@ -2,19 +2,23 @@
 
 ## Supported versions
 
-Only the latest released version is supported. There is no released version yet
-(0.1.0 is in preparation).
+Only the latest released version is supported. That is currently
+[v0.1.0](https://github.com/SaudiSavvy/wakkal/releases/tag/v0.1.0).
 
 ## Reporting a vulnerability
 
 Please report suspected vulnerabilities privately through GitHub's
-**private vulnerability reporting**: use "Report a vulnerability" on the
-[Security tab](https://github.com/SaudiSavvy/wakkal/security) of
-`SaudiSavvy/wakkal`. Do not open a public issue.
+**private vulnerability reporting**, which is enabled for this repository:
 
-The repository is private during release preparation, and private vulnerability
-reporting has not been enabled yet. It will be enabled when the repository becomes
-public. Until then, the Security tab may not offer the reporting form.
+1. Sign in to GitHub.
+2. Open the [Security tab](https://github.com/SaudiSavvy/wakkal/security) and choose
+   **Report a vulnerability**, or go directly to
+   <https://github.com/SaudiSavvy/wakkal/security/advisories/new>.
+3. Describe the issue, the affected version, and the steps or input needed to
+   reproduce it. Use a minimal, fictional HTML file rather than real personal data.
+
+The report is visible only to you and the maintainer. Please do not open a public
+issue, pull request or discussion for a suspected vulnerability.
 
 ## Security model of the supported CLI
 

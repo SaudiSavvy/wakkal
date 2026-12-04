@@ -11,9 +11,9 @@ three things that often go wrong on Arabic and multilingual pages:
 It is the first component of WAKKAL, a longer-term project about how well AI agents can
 use Arabic and multilingual websites. The current product is the linter.
 
-> **Status: v0.1.0 in release preparation. Not yet published.** The supported product is
-> the default CLI for trusted local HTML. The optional rendered mode is experimental
-> (see below).
+> **Status: v0.1.0 released** ([release notes](https://github.com/SaudiSavvy/wakkal/releases/tag/v0.1.0)).
+> Source only. The supported product is the default CLI for trusted local HTML. The
+> optional rendered mode is experimental (see below).
 
 ## Install
 
